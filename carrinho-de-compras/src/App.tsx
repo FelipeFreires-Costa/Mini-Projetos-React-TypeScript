@@ -1,5 +1,6 @@
 import Carrinho from './components/Carrinho'
-import type { Produto, ItemCarrinho} from './types/types'
+import Vitrine from './components/Vitrine'
+import type { Produto, ItemCarrinho } from './types/types'
 import { useState } from 'react'
 function App() {
   const produtosDaLoja: Produto[] = [
@@ -40,13 +41,16 @@ function App() {
   return(
     <div>
     {
-      produtosDaLoja.map((item: Produto) => (
-        <Carrinho
-          key={item.id}
-          produto={item}
+      produtosDaLoja.map((produto) => (
+        <Vitrine
+          key={produto.id}
+          produto={produto}
+          aoAdicionar={adicionarAoCarrinho}
         />
       ))
     }
+    <Carrinho itens={carrinho}/>
+
     </div>
 
   )

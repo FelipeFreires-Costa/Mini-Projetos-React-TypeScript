@@ -10,7 +10,7 @@ type Props = {
   aoAdicionar: (produto : Produto) => void
 }
 
-const Vitrine = ({ produto, aoAdicionar } : props) => {
+const Vitrine = ({ produto, aoAdicionar } : Props) => {
   return (
     <div style={{border: "1px solid gray", padding: 10, margin: 10}}>
       <h3>{produto.nome}</h3>

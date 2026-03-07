@@ -13,6 +13,9 @@ const Carrinho = ({ itens } : CarrinhoProps) => {
       <h2>Carrinho</h2>
         {itens.map((item) => (
           <div key={item.id}>
+            {item.nome} | Qtd: {item.quantidade} | R$ {item.preco}
+            <h3>Total: R$ {total}</h3>
+          </div>
         ))}
     </div>
   )
