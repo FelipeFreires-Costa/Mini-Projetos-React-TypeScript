@@ -1,3 +1,4 @@
+import Carrinho from './components/Carrinho'
 import type { Produto, ItemCarrinho} from './types/types'
 import { useState } from 'react'
 function App() {
@@ -37,7 +38,17 @@ function App() {
     
   }
   return(
-    
+    <div>
+    {
+      produtosDaLoja.map((item: Produto) => (
+        <Carrinho
+          key={item.id}
+          produto={item}
+        />
+      ))
+    }
+    </div>
+
   )
 }
 
